@@ -8,9 +8,9 @@
 
 **她有自己的脾气、小心愿，还有一条藏不住事的尾巴。**
 
-[**下载 1.2.0 安装包**](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/releases/download/v1.2.0/WhaleMaid-1.2.0-Windows-x64.zip)　·　[版本说明与校验](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/releases/tag/v1.2.0)　·　[使用手册](docs/guide.md)　·　[反馈问题](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/issues)
+[**下载 1.2.1 安装包**](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/releases/download/v1.2.1/WhaleMaid-1.2.1-Windows-x64.zip)　·　[版本说明与校验](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/releases/tag/v1.2.1)　·　[使用手册](docs/guide.md)　·　[反馈问题](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/issues)
 
-Windows x64　·　简体中文　·　103 段动画　·　86 段待机轮播　·　五种休息坐姿　·　八种桌面小游戏　·　基础玩法离线可用
+Windows x64　·　简体中文　·　103 段动画　·　86 段待机轮播　·　八种休息坐姿　·　八种桌面小游戏　·　基础玩法离线可用
 
 <img src="media/hello.webp" width="29%" alt="鲸鱼娘挥手打招呼"><img src="media/rice.webp" width="29%" alt="送她一碗白米饭"><img src="media/seat-gaming.webp" width="29%" alt="坐下休息时拿着掌机打游戏">
 
@@ -20,9 +20,9 @@ Windows x64　·　简体中文　·　103 段动画　·　86 段待机轮播�
 
 <div align="center">
 
-<img src="media/seat-normal.webp" width="420" alt="鲸鱼娘坐在 Windows 任务栏上，腿垂在任务栏前">
+<img src="media/seat-laptop.webp" width="47%" alt="鲸鱼娘把轻薄本放在腿上打字"><img src="media/seat-normal.webp" width="47%" alt="鲸鱼娘坐在 Windows 任务栏上，腿垂在任务栏前">
 
-<sub>坐下休息 · 正常坐姿　｜　任务栏示意，角色使用程序内 240 帧原动画</sub>
+<sub>电脑办公与正常坐姿　｜　任务栏示意，每个动作使用程序内的 240 帧动画</sub>
 
 </div>
 
@@ -31,19 +31,21 @@ Windows x64　·　简体中文　·　103 段动画　·　86 段待机轮播�
 
 [本版更新日志](更新日志.md)　·　[设置与玩法](docs/guide.md)　·　[校验下载](docs/verify.md)
 
-## 1.2.0 有什么新变化？
+## 1.2.1 有什么新变化？
 
-现在右键就能快速对话、快速识屏或问问鲸鱼娘。坐下时可以在五种姿势之间切换，选「随机」则每次落座重新选择。她会在窗沿打游戏，也会安静地坐着陪你。互动菜单里还多了八种桌面小游戏，从五子棋、黑白棋到偷吃饭团，想玩哪个点哪个。
+她可以坐在窗沿上干杯、刷手机，或把轻薄本放在腿上打字。选「轮播」会在坐着时按段换动作，选「随机」会在每次重新坐下时抽取。右键菜单顶部可以直接查看她的心情和分数。
+
+[查看轮播次数与概率](docs/guide.md#坐姿怎么轮播)
 
 | 想做什么 | 入口 |
 | --- | --- |
 | 下一盘五子棋、黑白棋或翻牌配对 | 互动 → 五子棋 / 黑白棋 / 记忆翻牌 等八种小游戏 |
-| 换一种坐下休息的姿势 | 动画工作室 → 坐姿（正常 / 嘲笑 / 困了 / 专注 / 打游戏 / 随机） |
+| 换一种坐下休息的姿势 | 桌宠控制 → 坐姿动画 → 轮播、随机或八种固定坐姿 |
 | 给等待回复、回答和回复结束安排不同动作 | 动画工作室 → 动作与台词 → 搜索 AI |
 | 让某个道具更常播放喜欢的动作 | 动画工作室 → 选择道具 → 调整该动作的权重 |
 | 改台词或道具心愿 | 日常文案 → 搜索关键词，改动与工作室共用 |
 | 让她在桌面走动 | 桌宠控制 → 自主走动，默认关闭 |
-| 找回本版的初始设置 | 全部设置 → 数据与备份 → 本机数据 → 恢复 1.2.0 默认设置… |
+| 找回本版的初始设置 | 全部设置 → 数据与备份 → 本机数据 → 恢复 1.2.1 默认设置… |
 
 恢复前会先备份，退出并重新打开后生效。已有模型账号、聊天、个人文件和日常进度保留。只想调整一组 AI 动作时，用该组自己的恢复按钮即可。
 
@@ -80,7 +82,7 @@ Windows x64　·　简体中文　·　103 段动画　·　86 段待机轮播�
 - **按你的口味养**：103 段透明动画、86 段待机轮播、12 件小道具；动画工作室能按场景、动作和心情写台词，还能导入自己的动作、图标和表情包；小秘密、签文、猜拳黑话都能改。
 - **懂你的工作节奏**：开了 Codex 或 DSH 联动，你写代码、跑任务、等待确认、成功或失败，她都会用自己的方式接上一句；也可以接入 AI 模型聊天、截图提问、解读文件。不接也能离线玩个够。
 
-桌宠内置 103 段常规动画和 5 种休息坐姿，安装后即可离线播放。
+桌宠内置 103 段常规动画和 8 种休息坐姿，安装后即可离线播放。
 
 <a id="install"></a>
 
@@ -88,8 +90,8 @@ Windows x64　·　简体中文　·　103 段动画　·　86 段待机轮播�
 
 | 下载 | 适合谁 | 解压后打开 |
 | --- | --- | --- |
-| [Windows x64 安装包](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/releases/download/v1.2.0/WhaleMaid-1.2.0-Windows-x64.zip) | 想用桌面快捷方式和 Windows 卸载入口 | 安装鲸鱼娘.exe |
-| [轻量迁移包](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/releases/download/v1.2.0/WhaleMaid-1.2.0-Lite-Migration-Windows-x64.zip) | 换电脑或希望解压即用 | 鲸鱼娘文件夹中的 StarPet.exe |
+| [Windows x64 安装包](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/releases/download/v1.2.1/WhaleMaid-1.2.1-Windows-x64.zip) | 想用桌面快捷方式和 Windows 卸载入口 | 安装鲸鱼娘.exe |
+| [轻量迁移包](https://github.com/OjjYeyaolianqilai/mesugaki-whale-girl-deskpet/releases/download/v1.2.1/WhaleMaid-1.2.1-Lite-Migration-Windows-x64.zip) | 换电脑或希望解压即用 | 鲸鱼娘文件夹中的 StarPet.exe |
 
 两种下载任选其一。请先[核对下载文件](docs/verify.md)，再全部解压。安装包内的 EXE 和 BIN 需要保留在同一目录。公开版不附带本地模型、账号或任何人的聊天记录。使用迁移版时，个人设置仍在 Windows 文档目录下的 Codex／StarPetSolo。换机步骤见包内说明。
 
@@ -116,7 +118,7 @@ Windows x64　·　简体中文　·　103 段动画　·　86 段待机轮播�
 ## 右键菜单速查
 
 <div align="center">
-<img src="media/menu.png" width="231" alt="鲸鱼娘 1.2.0 的主菜单">
+<img src="media/menu.png" width="231" alt="鲸鱼娘 1.2.1 的主菜单">　<img src="media/poses.png" width="185" alt="轮播、随机和八种固定坐姿">
 </div>
 
 | 想做什么 | 从这里开始 |
@@ -377,7 +379,7 @@ Windows x64　·　简体中文　·　103 段动画　·　86 段待机轮播�
 
 ## 更新、备份与常见问题
 
-**第一次安装，为什么有两个大文件？**　ZIP 里是安装器和配套数据。请解压整个文件夹，保留 `安装鲸鱼娘.exe` 和 `WhaleMaid-1.2.0.bin` 的原名。直接在压缩软件中双击 EXE，安装器可能找不到数据文件。
+**第一次安装，为什么有两个大文件？**　ZIP 里是安装器和配套数据。请解压整个文件夹，保留 `安装鲸鱼娘.exe` 和 `WhaleMaid-1.2.1.bin` 的原名。直接在压缩软件中双击 EXE，安装器可能找不到数据文件。
 
 **装过早期版本怎么换？**　先退出桌宠，备份个人数据与外部素材，再从 Windows「已安装的应用」卸载旧版，保留个人数据后安装新版。同一 Windows 账户下的多个版本可能共用设置，请不要同时运行。
 
@@ -389,7 +391,7 @@ Windows x64　·　简体中文　·　103 段动画　·　86 段待机轮播�
 
 **拖文件没反应？**　先用资源管理器中的本地普通文件，检查「全部设置 → 文件与感知」里的接收开关和三选区设置。也可以在「我的口袋」中点「添加文件」或用 `Ctrl+V` 暂存。
 
-**只有 Windows 版吗？**　1.2.0 提供 Windows x64 安装包。仓库用于发布应用、预览素材与使用文档，没有提供整套可编译工程。
+**只有 Windows 版吗？**　1.2.1 提供 Windows x64 安装包。仓库用于发布应用、预览素材与使用文档，没有提供整套可编译工程。
 
 想找更多操作细节，请看[使用手册](docs/guide.md)。
 
