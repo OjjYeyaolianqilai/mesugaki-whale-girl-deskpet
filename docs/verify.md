@@ -4,8 +4,8 @@
 
 ## 先核对下载包
 
-- `WhaleMaid-1.2.1-Lite-Migration-Windows-x64.zip` 共 1,336,522,037 字节。
-- `WhaleMaid-1.2.1-Windows-x64.zip` 共 1,336,912,401 字节。
+- `WhaleMaid-1.2.1-Lite-Migration-Windows-x64.zip` 共 1,555,537,496 字节。
+- `WhaleMaid-1.2.1-Windows-x64.zip` 共 1,555,928,550 字节。
 
 在下载目录打开 PowerShell，运行下面的命令。只需核对自己下载的那一份，文件名与 SHA-256 都应匹配，字母大小写不影响比较。校验不一致时请停止安装并重新下载。
 
@@ -14,8 +14,8 @@ Get-ChildItem -File -Filter 'WhaleMaid-1.2.1-*.zip' | Get-FileHash -Algorithm SH
 ```
 
 ```text
-79c6418a68fdbbba6198e4fecb4e07b593ddb5dc826e941806f5585512fa8ac5  WhaleMaid-1.2.1-Lite-Migration-Windows-x64.zip
-357032e1ee5e2b490beb982c49f0b2fb9c84f995aac12ea3b1835ed37d1fcc38  WhaleMaid-1.2.1-Windows-x64.zip
+eff237b981ff46879b03bcc7720c5fb08098019d2b88ba6497295b9d4081c4be  WhaleMaid-1.2.1-Lite-Migration-Windows-x64.zip
+f7b0c34373baf980ec0c9cefa2455ecb9a90e68e83106bd1ef963161943f504f  WhaleMaid-1.2.1-Windows-x64.zip
 ```
 
 ## 核对发布签名
